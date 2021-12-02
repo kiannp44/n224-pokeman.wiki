@@ -3,4 +3,4 @@
 - Make Milestones for each week and assign them to the roles. 
 - Make labels for technical and design roles/changes.
 
-![](https://cs-p-hq.slack.com/files/U02BSKUPXJ7/F02PQS23ELR/ss.png)
+https://files.slack.com/files-pri/TUDAF53UJ-F02PQS23ELR/ss.png
