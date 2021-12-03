@@ -1,4 +1,3 @@
-# Deployment:
 
 ## **1. Deployment Manager- Notes and Setup**
 1. For my equipment I have decided to go with AWS and successfully created an account
