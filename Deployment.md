@@ -28,3 +28,7 @@ Steps:
 
      7. Review Instance Launch
 Before leaving ADMIN session on AWS go to EC2 running instances and find your IPV4 address.
+
+Plans/Times: 
+
+
