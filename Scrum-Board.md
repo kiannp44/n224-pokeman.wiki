@@ -20,4 +20,4 @@ _- Make Milestones for each week and assign them to the roles._
 
 _- Make labels for technical and design roles/changes._
 
-https://files.slack.com/files-pri/TUDAF53UJ-F02PQS23ELR/ss.png
+[Week 1 Table](https://cdn.discordapp.com/attachments/645054705847762944/918973129479561347/image.png)
