@@ -12,8 +12,8 @@ We use things such as check boxes to indicate the components that are being work
 
 **Things Scrum Master Should Add**
 _- Need to make roles for each individual person._
-_- Need to work on the ReadME, organize the Journals, Tasks, Commits, etc into boxes for teacher convenience. _
-_- Make Milestones for each week and assign them to the roles. _
+_- Need to work on the ReadME, organize the Journals, Tasks, Commits, etc into boxes for teacher convenience._
+_- Make Milestones for each week and assign them to the roles._
 _- Make labels for technical and design roles/changes._
 
 https://files.slack.com/files-pri/TUDAF53UJ-F02PQS23ELR/ss.png
