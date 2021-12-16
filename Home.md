@@ -1,1 +1,1 @@
-This is our homepage of our collectables website.
+This is our homepage of our collectable's website.
