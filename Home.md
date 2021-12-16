@@ -1,1 +1,1 @@
-Welcome to the n224-pokeman wiki!
+This is our homepage of our collectables website.
