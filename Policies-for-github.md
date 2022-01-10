@@ -14,3 +14,5 @@ For very large features, we will fork the code and send a pull request when the 
 
 This trimester, everyone will communicate a lot to figure out what each person is working on and the vision we want to go with each feature, so we avoid issues when merging and committing.
 -important- merging and committing causes faults for you and the other person, so don't do it
+
+(when reviewing or fixing code in GitHub go to your branch first, go to the main branch page and click on the main on the top left corner then click on your name
