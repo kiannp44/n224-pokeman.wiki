@@ -1,7 +1,7 @@
 * Binary/Hexadecimal - conversion where a binary number with base 2 is converted to a base 16 system (or hexadecimal)
 * Bit - a binary digit, the smallest increment
 * Nibble - half of an eight-bit byte, 4 digits
-* Byte - a unit of memory data equal to about seven or eight bits
+* Byte - a unit of memory data equal to eight bits
 * Lossless/Lossy Compression - Lossless in file compression while keeping the data the same, while lossy permanently removes the data 
 * Metadata - Data about data
 * Computer Network - Connection between 2 or more computers that communicate data electronically
