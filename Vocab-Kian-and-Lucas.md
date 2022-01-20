@@ -14,7 +14,7 @@
 * POST - Power-On Self-Test
 * MVC - model-view-controller
 * CRUD - Create, Read, Update and Delete
-* FETCH - Getting, reading, or moving data objects
+* FETCH - retrieval of data by a software program, script, or hardware device
 * Async - A process operate independently of other processes
 * REST - Representable State Transfer, guides design and development
 * API/Library - API is a software that accesses data to display information
