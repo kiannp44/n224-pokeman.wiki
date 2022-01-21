@@ -119,6 +119,7 @@ MVC, an acronym that stands for Model, View, and Controller which is a design pa
 
 
 * CRUD - Create Read Update Delete, its an operation of persistent storage
+form method="POST" ID="create" action={{url_for('crud.create')}} >
 * FETCH - gaining data from a software program or script, when gained it's moved to an alternate location or displayed
 * Async - executing a block or line of code that without stopping the thread where the action is occurring
 * REST - Representational state transfer, to guide the design and development of architecture
