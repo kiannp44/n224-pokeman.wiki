@@ -4,7 +4,7 @@ Binary is a numeric system that uses digits 0 and 1
 
 Hexadecimal is a numeric system that have 16 as its base. It uses digits from 0 to 9 and then a through f after.
 
-`
+```
 <button class="button1" style=
         "color: #ffffff;
     width: 50%;
@@ -16,22 +16,23 @@ Hexadecimal is a numeric system that have 16 as its base. It uses digits from 0 
     text-decoration: none;">
     <a class="button1" href="/GavinAboutMe/">New Show</a>
 </button>
-`
+```
 
 
 ## Bit
 ### Definition
 One digit of a binary
 
-`        const BITS = '{{ BITS }}'; let max = '{{ MAX }}'; let MAX = parseInt(max, 10);
-        // return string with current value of each bit
-        function getBits() {
-            let bits = "";
-            for(let i = 0; i < BITS; i++) {
-                bits = bits + document.getElementById('digit' + i).value;
-            }
-            return bits;
-`
+```
+const BITS = '{{ BITS }}'; let max = '{{ MAX }}'; let MAX = parseInt(max, 10);
+// return string with current value of each bit
+function getBits() {
+    let bits = "";
+    for(let i = 0; i < BITS; i++) {
+        bits = bits + document.getElementById('digit' + i).value;
+    }
+    return bits;
+```
 
 
 ## Nibble
@@ -55,14 +56,15 @@ Lossy compression is a form of compression where the file size is reduced by rem
 ### Definition
 A set of data that gives information on another set of data
 
-`                        <td>
-                            <div>{{image.file}}</div>
-                            <div>{{image.format}}</div>
-                            <div>{{image.size}}</div>
-                            <div>{{image.label}}</div>
-                            <div>{{image.source}}</div>
-                        </td>
-`
+```
+<td>
+    <div>{{image.file}}</div>
+    <div>{{image.format}}</div>
+    <div>{{image.size}}</div>
+    <div>{{image.label}}</div>
+    <div>{{image.source}}</div>
+</td>
+```
 
 
 ## Computer Network
@@ -93,16 +95,17 @@ IP also known as Internet protocol is a set of rules for routing packets of data
 ### Definition
 HTTP also known as HyperText Transfer Protocol is the protocol that allows users to get web pages from a web server. It also allows web servers to send data back to the user.
 
-`
-    url = "https://movie-database-imdb-alternative.p.rapidapi.com/"
-`
+```
+url = "https://movie-database-imdb-alternative.p.rapidapi.com/"
+```
 
 ## Get
 ### Definition
 A command used by a user to request data from a web server
-`
-    response = requests.request("GET", url, headers=headers, params=querystring)
-`
+
+```
+response = requests.request("GET", url, headers=headers, params=querystring)
+```
 
 
 ## POST
