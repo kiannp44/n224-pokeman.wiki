@@ -118,7 +118,10 @@ A command used by a user to send data to a web server
 MVC, an acronym that stands for Model, View, and Controller which is a design pattern that defines the relationship between user interfaces and data bases.
 
 
-* CRUD - Create Read Update Delete, its an operation of persistent storage
+## CRUD
+### Definition
+Create Read Update Delete, its an operation of persistent storage
+
 ```
 <form method="POST" ID="create" action={{url_for('crud.create')}} >
 ```
@@ -132,71 +135,72 @@ MVC, an acronym that stands for Model, View, and Controller which is a design pa
 <form method="POST" ID="read" action={{url_for('crud.delete')}} >
 ```
 
+
 ## FETCH
-# Definition
+### Definition
 Gaining data from a software program or script, when gained it's moved to an alternate location or displayed
 
 
 ## Async
-# Definition
+### Definition
 Executing a block or line of code that without stopping the thread where the action is occurring
 
 
 ## REST
-# Definition
+### Definition
 Representational state transfer, to guide the design and development of architecture
 
 
 ## API/Library
-# Definition
+### Definition
 Part of the library that the user is able to see, contains classes and functions users have access to
 
 
 ## OOP
-# Definition
+### Definition
 Object-oriented programming, 
 
 
 ## Class
-# Definition
+### Definition
 A blueprint that defines methods and variables that are common to all the objects of a certain kind
 
 
 ## Attribute
-# Definition
+### Definition
 A property or characteristic, may also be a container for the property of an object
 
 
 ## Method
-# Definition
+### Definition
 A procedure linked to a message and an object, allows sending objects to invoke behavior of that object 
 
 
 ## Object
-#Definition
+### Definition
 A collection of properties, properties contain the info of a name, a key, and or a value
 
 
 ## Procedures/Functions
-# Definition
+### Definition
 A piece of code defined that is able to run multiple times, functions need input and output while procedures can run code without having input or output
 
 
 ## Data/procedural Abstraction
-# Definition
+### Definition
 Data abstraction is the separation of logical properties of data, procedural abstraction is the separation of logical properties of actions 
 
 
 ## Sort
-# Definition
+### Definition
 An algorithm that allows elements to be put into a listed order
 
 
 ## Search-Linear/Binary
-# Definition 
+### Definition 
 Linear search is finding an element in a list sequentially until its found, Binary search is finding the middle element recursively
 
 
 ## Blueprints
-# Definition 
+### Definition 
 A plan or outline used in order to build the architecture of a software process
