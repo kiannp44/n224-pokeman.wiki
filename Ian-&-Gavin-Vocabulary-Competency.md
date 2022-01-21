@@ -1,4 +1,3 @@
-# **Ian & Gavin Vocabulary Competency**
 ## Binary/Hexadecimal
 ### Definition
 Binary is a numeric system that uses digits 0 and 1
