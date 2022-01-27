@@ -1,3 +1,5 @@
+Domain: pokeman.cf
+Subdomain: readme.pokeman.cf
 
 ## **1. Deployment Manager- Notes and Setup**
 1. For my equipment I have decided to go with AWS and successfully created an account
@@ -29,6 +31,5 @@ Steps:
      7. Review Instance Launch
 Before leaving ADMIN session on AWS go to EC2 running instances and find your IPV4 address.
 
-Plans/Times: 
 
 
