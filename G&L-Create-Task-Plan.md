@@ -1,0 +1,8 @@
+PBL Feature: Collectable Recommendation Filter
+
+Users are given a tree structure survey in which they will select a series of options based on their interests which finally displays a recommendation. The **GOAL** is to provide users with a Funko Pop recommendation that will be based on the answers that they choose and in this case, will display a Funko Pop that we think they will like.   
+
+
+### Week 10 Plan: 
+### Week 11 Plan:
+
