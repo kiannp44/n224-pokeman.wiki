@@ -11,8 +11,10 @@ Here is our tree structure plan and what we imagine implementing into our websit
 
 ***
 
-1. Week 10 Plan: Continue working on create-task plan and make more branches for the trees. Insert/substitute photos in for buttons
+1. Week 9: Create Wiki Plan and add an image of the outline. Plan for the next 3 weeks, create wireframe, and begin the code. 
 
-2. Week 11 Plan: Re-set up deployment instance again. Get domain and everything up and running with updated website, make the website look better, fix bugs. 
+2. Week 10 Plan: Continue working on create-task plan and make more branches for the trees. Insert/substitute photos in for buttons
+
+3. Week 11 Plan: Re-set up deployment instance again. Get domain and everything up and running with updated website, make the website look better, fix bugs. 
 
 
