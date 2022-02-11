@@ -5,18 +5,36 @@ Description:
 
 ***
 
-## Plan: Use a series of buttons in a tree-like format which finally leads to a collection of funkos to choose from. 
-Here is our tree structure plan and what we imagine implementing into our website: 
+### Inspiration/Layout Idea
+We will use the idea of a binary tree or a tree format in general. This will have different branches which will eventually lead to an outcome or in this case, a recommendation. 
 
-![IMG_5445 HEIC](https://user-images.githubusercontent.com/89277966/153532546-2d0c0d0e-c098-401e-b7ff-ad47af59af4f.jpg)
+[Binary Tree](https://www.google.com/imgres?imgurl=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fcdn-uploads%2Fbinary-tree-to-DLL.png&imgrefurl=https%3A%2F%2Fwww.geeksforgeeks.org%2Fbinary-tree-data-structure%2F&tbnid=bCdgtXzvQdQwqM&vet=12ahUKEwjoy_3U4Pb1AhU4GjQIHQ42AB8QMygBegUIARDVAQ..i&docid=IosiUP7o_gwBPM&w=420&h=314&q=Binary%20Tree&ved=2ahUKEwjoy_3U4Pb1AhU4GjQIHQ42AB8QMygBegUIARDVAQ)
 
 ***
 
-1. Week 9: Create Wiki Plan and add an image of the outline. Plan for the next 3 weeks, create wireframe, and begin the code. 
 
-2. Week 10 Plan: Continue working on create-task plan and make more branches for the trees. Insert/substitute photos in for buttons
+## Plan: Use a series of buttons in a tree-like format which finally leads to a collection of funkos to choose from. 
+Here is our tree structure plan and what we imagine implementing into our website: 
 
-3. Week 11 Plan: Re-set up deployment instance again. Get domain and everything up and running with updated website, make the website look better, fix bugs. 
+> ![IMG_5445 HEIC](https://user-images.githubusercontent.com/89277966/153532546-2d0c0d0e-c098-401e-b7ff-ad47af59af4f.jpg)
+
+***
+
+### Week 9 Plan: 
+1. Create Plan and outline on the Wiki. Include Images. 
+2. Plan for the next 3 weeks.
+3. Create a wireframe.
+4. Begin the code. 
+
+### Week 10 Plan: 
+1. Continue working on create-task plan and make more branches for the trees. 
+2. Insert/substitute photos in for buttons.
+3. Clean/Polish up the page.
+
+### Week 11 Plan: 
+1. Re-set up deployment instance again (deleted because I thought it was charging money).
+2. Get domain and everything up and running again with updated website. 
+3. Clean up make the website look better, fix bugs, organize for final submit. 
 
 
 ***
