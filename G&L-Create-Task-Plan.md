@@ -28,6 +28,7 @@ Here is our tree structure plan and what we imagine implementing into our websit
 1. Create Plan and outline on the Wiki. Include Images. 
 2. Plan for the next 3 weeks.
 3. Create a wireframe.
+![Funko Pop Recommendations Wireframe](https://cdn.discordapp.com/attachments/645054705847762944/941596065755447306/unknown.png)
 4. Begin the code. 
 
 ### Week 10 Plan: 
