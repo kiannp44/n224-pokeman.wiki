@@ -8,7 +8,7 @@ Description:
 ### Inspiration/Layout Idea
 We will use the idea of a binary tree or a tree format in general. This will have different branches which will eventually lead to an outcome or in this case, a recommendation. 
 
-[Binary Tree](https://www.google.com/imgres?imgurl=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fcdn-uploads%2Fbinary-tree-to-DLL.png&imgrefurl=https%3A%2F%2Fwww.geeksforgeeks.org%2Fbinary-tree-data-structure%2F&tbnid=bCdgtXzvQdQwqM&vet=12ahUKEwjoy_3U4Pb1AhU4GjQIHQ42AB8QMygBegUIARDVAQ..i&docid=IosiUP7o_gwBPM&w=420&h=314&q=Binary%20Tree&ved=2ahUKEwjoy_3U4Pb1AhU4GjQIHQ42AB8QMygBegUIARDVAQ)
+> ![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/binary-tree-to-DLL.png)
 
 ***
 
