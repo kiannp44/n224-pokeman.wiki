@@ -8,7 +8,10 @@ Description:
 ### Inspiration/Layout Idea
 We will use the idea of a binary tree or a tree format in general. This will have different branches which will eventually lead to an outcome or in this case, a recommendation. 
 
+Binary Tree Layout
 > ![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/binary-tree-to-DLL.png)
+
+Tree Structure/Brainstorming Web Layout
 > ![](https://www.researchgate.net/profile/Masoud-Sattari/publication/271952500/figure/fig1/AS:392074961670149@1470489363273/Simple-tree-structure-of-activities.png)
 
 ***
