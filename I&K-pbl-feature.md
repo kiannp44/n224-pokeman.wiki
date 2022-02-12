@@ -31,8 +31,8 @@ h5 {
   padding: 0 20px;
 }
 ```
-This code shows the start of the outline of the blocks on the tic tac toe board,the player colors are for the colors the blocks will change when selected and the X's and O's are placed on. 
+# Hotwheels
+We also want to start the coding for the page of Hotwheels, we already have the images we want to place on our website but the code has not been placed down yet. We will be taking breaks from both switching it back and forth in able to possibly finish this by the end of next week before break. 
+Here is the wireframe for it
+![Screenshot 2022-02-11 6 10 20 PM](https://user-images.githubusercontent.com/89225478/153692425-5dffc246-474c-4ae9-be5c-4e9cc15cf2cb.png)
 
-# Hotwheels page
-
-We will also begin the coding for the Hotwheels page, the last collectibles page for our website, we have the Funko pops, pokemon cards, and the Fortnite page, we have chosen the certain "cars" to add on the catalog for the website it will be similar to the other catalogs, it will be made with javascript. 
