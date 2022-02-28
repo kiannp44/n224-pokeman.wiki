@@ -101,13 +101,21 @@ The data contained in the list are image file names and directory to different h
 The list manages complexity in my program by making iteration possible. Without the list I would have to list out each image url and app route in the html file itself and add css to each of them, but with the list I can just loop the image url and app routes I want in my html with a few lines of code.
 
 ### 3c. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure.
-#### i. 
-#### ii. 
-#### iii. 
-#### iv. 
+#### i. The first program code segment must be a student-developed procedure that
+> ![] Defines the procedure’s name and return type (if necessary) 
+> ![] Contains and uses one or more parameters that have an effect on the functionality of the procedure
+> ![] Implements an algorithm that includes sequencing, selection, and iteration
+#### ii. The second program code segment must show where your student-developed procedure is being called in your program
+#### iii. Describes in general what the identified procedure does and how it contributes to the overall functionality of the program
+#### iv.  Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
 
 ### 3d. Provide a written response that does all three of the following:
-#### i. 
-#### ii. 
-#### iii. 
-#### iv. 
+#### i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
+First call:
+Second call:
+#### ii. Describes what condition(s) is being tested by each call to the procedure
+Condition(s) tested by the first call:
+Condition(s) tested by the second call:
+#### iii. Identifies the result of each call
+Result of the first call:
+Result of the second call:
