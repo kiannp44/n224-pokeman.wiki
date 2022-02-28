@@ -1,4 +1,6 @@
-Video: https://www.loom.com/share/52a2145758c1432e8b7eec24cf662178
+## 1 Minute Video: https://www.loom.com/share/52a2145758c1432e8b7eec24cf662178
+[Create Task Video](https://drive.google.com/file/d/19WveZC_9lHEb9BbEP6NmZ4k68LnXI8TT/view?usp=sharing)
+
 # PBL Feature: Collectable Recommendation Filter
 
 Description: 
@@ -127,7 +129,7 @@ Result of the second call:
 #### i. Describes the overall purpose of the program: to provide users with a Funko Pop recommendation that will be based on the answers that they choose and in this case, will display a Funko Pop that we think they will like.   
 
 #### ii. Describes what functionality of the program is demonstrated in the video
-My partner and I made a survey based on the binary tree concept where we start from a few different choices and slowly narrow them down to help the user choose their best options. We did this by putting images on a html file that directs to different files based on what the user chooses, the content presented is slowly narrowed down until the user reaches the end and have their results displayed.
+We were inspired by the idea of the binary tree and were able to successfully implement a similar format into our own website. Essentially, users are directed to a page in which they have a list of choices and choose one of the four options. When this is done the user is redirected, and another few options are displayed. The user chooses one based on their liking and interests and finally the recommended Funko Pops are displayed based on what they chose. 
 #### iii. Describes the input and output of the program demonstrated in the video
 The input of the program is the user's opinion or their mouse clicking on the opinions given by the pictures. The output of the program is information on products that the user would most likely want based on their opinion.
 
@@ -202,6 +204,3 @@ Condition(s) tested by the second call:
 #### iii. Identifies the result of each call
 Result of the first call:
 Result of the second call:
-
-## 1 Minute Video
-[Create Task Video](https://drive.google.com/file/d/19WveZC_9lHEb9BbEP6NmZ4k68LnXI8TT/view?usp=sharing)
