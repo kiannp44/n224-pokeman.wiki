@@ -54,3 +54,30 @@ You will be provided with a significant amount of class time during the remainde
 1. Final program code (created independently or collaboratively) 
 2. A video that displays the running of your program and demonstrates functionality you developed (created independently) 
 3. Written responses to all the prompts in the performance task (created independently)
+
+***
+
+
+## Written Portion
+
+###3a. Provide a written response that does all three of the following: 
+####i. Describes the overall purpose of the program
+####ii. Describes what functionality of the program is demonstrated in the video
+####iii. Describes the input and output of the program demonstrated in the video
+
+###3b. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
+####i. 
+####ii. 
+####iii. 
+####iv. 
+####v. 
+
+###3c. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure.
+####i. 
+####ii. 
+####iii. 
+####iv. 
+
+###3d. Provide a written response that does all three of the following:
+####i. 
+####i. 
