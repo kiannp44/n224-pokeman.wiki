@@ -60,24 +60,26 @@ You will be provided with a significant amount of class time during the remainde
 
 ## Written Portion
 
-###3a. Provide a written response that does all three of the following: 
-####i. Describes the overall purpose of the program
-####ii. Describes what functionality of the program is demonstrated in the video
-####iii. Describes the input and output of the program demonstrated in the video
+### 3a. Provide a written response that does all three of the following: 
+#### i. Describes the overall purpose of the program
+#### ii. Describes what functionality of the program is demonstrated in the video
+#### iii. Describes the input and output of the program demonstrated in the video
 
-###3b. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
-####i. 
-####ii. 
-####iii. 
-####iv. 
-####v. 
+### 3b. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
+#### i. 
+#### ii. 
+#### iii. 
+#### iv. 
+#### v. 
 
-###3c. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure.
-####i. 
-####ii. 
-####iii. 
-####iv. 
+### 3c. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure.
+#### i. 
+#### ii. 
+#### iii. 
+#### iv. 
 
-###3d. Provide a written response that does all three of the following:
-####i. 
-####i. 
+### 3d. Provide a written response that does all three of the following:
+#### i. 
+#### ii. 
+#### iii. 
+#### iv. 
