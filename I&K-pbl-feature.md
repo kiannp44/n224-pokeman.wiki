@@ -7,32 +7,3 @@ Were planning on making tic-tac-toe customized to relate to our website. We have
 These are some wireframes of what we will want to do
 
 Here is some code as well
-```
-$size-sm:        90px;
-$size:           140px;
-$spacing:        5px;
-
-$player-1-icon:  "\f00d";
-$player-2-icon:  "\f10c";
-
-$player-1-color: #dc685a;
-$player-2-color: #ecaf4f;
-$hover-color:    #3d4250;
-
-body {
-  color: #b6b5ca;
-  font-family: 'Arial', sans-serif;
-  margin: 0;
-  text-align: center;
-}
-
-h5 {
-  font-weight: 400;
-  padding: 0 20px;
-}
-```
-# Hotwheels
-We also want to start the coding for the page of Hotwheels, we already have the images we want to place on our website but the code has not been placed down yet. We will be taking breaks from both switching it back and forth in able to possibly finish this by the end of next week before break. 
-Here is the wireframe for it
-![Screenshot 2022-02-11 6 10 20 PM](https://user-images.githubusercontent.com/89225478/153692425-5dffc246-474c-4ae9-be5c-4e9cc15cf2cb.png)
-
