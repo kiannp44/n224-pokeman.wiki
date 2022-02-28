@@ -111,8 +111,8 @@ The list manages complexity in my program by making iteration possible. Without 
 
 ### 3d. Provide a written response that does all three of the following:
 #### i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
-First call:
-Second call:
+First call: 
+Second call: 
 #### ii. Describes what condition(s) is being tested by each call to the procedure
 Condition(s) tested by the first call:
 Condition(s) tested by the second call:
