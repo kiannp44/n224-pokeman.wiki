@@ -75,7 +75,8 @@ The list manages complexity in my program by making iteration possible. Without 
 </div>
 ```
 #### ii. The second program code segment must show where your student-developed procedure is being called in your program
-```<script>
+```
+<script>
     /* When the user clicks on the button,
     toggle between hiding and showing the dropdown content */
     function myFunction(myDropdown) {
