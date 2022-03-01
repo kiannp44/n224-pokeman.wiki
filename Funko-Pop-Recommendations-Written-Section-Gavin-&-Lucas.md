@@ -99,8 +99,9 @@ The list manages complexity in my program by making iteration possible. Without 
 </script>
 ```
 #### iii. Describes in general what the identified procedure does and how it contributes to the overall functionality of the program
-
+The procedure takes in the id parameter of the onclick function of each dropdown layout and 
 #### iv. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
+
 
 ### 3d. Provide a written response that does all three of the following:
 #### i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
