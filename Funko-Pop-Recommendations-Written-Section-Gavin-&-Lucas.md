@@ -6,8 +6,7 @@ The overall purpose of the program is to help the users of the website choose a 
 #### ii. Describes what functionality of the program is demonstrated in the video
 My partner and I made a survey based on the binary tree concept where we start from a few different choices and slowly narrow them down to help the user choose their best options. We did this by putting images on a html file that directs to different files based on what the user chooses, the content presented is slowly narrowed down until the user reaches the end and have their results displayed.
 #### iii. Describes the input and output of the program demonstrated in the video
-The input of the program is the list that I've created. The output of the program is the value that is matched to the key which is shown through iteration.
-
+The input of the program are the parameters from onclick and the output is the dropdown below.
 
 ### 3b. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
 #### i. The first program code segment must show how data have been stored in the list. 
@@ -106,10 +105,17 @@ The procedure takes in the id parameter of the onclick function of each dropdown
 ### 3d. Provide a written response that does all three of the following:
 #### i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
 First call: 
+```
+    <input src="/static/assets/LGcreatetask/avengersbutton.png" alt="none" type="image" class="dropbtn" onclick="myFunction('myDropdown')">
+```
 Second call: 
+```
+    <input src="/static/assets/LGcreatetask/guardiansofthegalaxybutton.png" alt="none" type="image" class="dropbtn" onclick="myFunction('myDropdown1')">
+```
+
 #### ii. Describes what condition(s) is being tested by each call to the procedure
-Condition(s) tested by the first call:
-Condition(s) tested by the second call:
+Condition(s) tested by the first call: 
+Condition(s) tested by the second call: 
 #### iii. Identifies the result of each call
-Result of the first call:
-Result of the second call:
+Result of the first call: Drop down below the avengers image
+Result of the second call: Drop down below the guardians of the galaxy image
