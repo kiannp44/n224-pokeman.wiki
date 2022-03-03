@@ -99,8 +99,6 @@ The list manages complexity in my program by making iteration possible. Without 
 ```
 #### iii. Describes in general what the identified procedure does and how it contributes to the overall functionality of the program
 The procedure takes in the id parameter of the onclick function of each dropdown layout and 
-#### iv. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
-
 
 ### 3d. Provide a written response that does all three of the following:
 #### i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
@@ -112,10 +110,6 @@ Second call:
 ```
     <input src="/static/assets/LGcreatetask/guardiansofthegalaxybutton.png" alt="none" type="image" class="dropbtn" onclick="myFunction('myDropdown1')">
 ```
-
-#### ii. Describes what condition(s) is being tested by each call to the procedure
-Condition(s) tested by the first call: 
-Condition(s) tested by the second call: 
-#### iii. Identifies the result of each call
+#### ii. Identifies the result of each call
 Result of the first call: Drop down below the avengers image
 Result of the second call: Drop down below the guardians of the galaxy image
